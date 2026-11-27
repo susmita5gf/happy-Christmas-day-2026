@@ -1,54 +1,50 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>বড়দিনের উৎসব – অ্যানিমেটেড দৃশ্য</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Merry Christmas 2026</title>
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <main class="stage" id="stage">
-    <h1 class="visually-hidden">বড়দিনের পার্টি</h1>
 
-    <!-- SVG দৃশ্য: script.js এখানে সব উপাদান আঁকবে -->
-    <svg id="scene" viewBox="0 0 800 500" preserveAspectRatio="xMidYMax meet"
-         role="group" aria-labelledby="scene-title scene-desc">
-      <title id="scene-title">বড়দিনের পার্টির দৃশ্য</title>
-      <desc id="scene-desc">
-        রাতের আকাশের নিচে একটি সাজানো বড়দিনের গাছ, মাথায় জ্বলজ্বলে তারা।
-        গাছের নিচে রঙিন উপহার। দুই পাশে হাত নাড়ানো ছোট ছোট শিশু আর লেজ নাড়ানো একটি ছোট্ট কুকুরছানা।
-      </desc>
-      <defs>
-        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#0a1230" />
-          <stop offset="1" stop-color="#27346b" />
-        </linearGradient>
-        <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
-          <feGaussianBlur stdDeviation="4" result="b" />
-          <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
-        </filter>
-      </defs>
-      <g id="layer-sky"></g>
-      <g id="layer-ground"></g>
-      <g id="layer-tree"></g>
-      <g id="layer-gifts"></g>
-      <g id="layer-children"></g>
-      <g id="layer-dog"></g>
-    </svg>
+  <main class="stage">
 
-    <!-- বরফ পড়ার ক্যানভাস -->
-    <canvas id="snow" aria-hidden="true"></canvas>
+    <div class="stars"></div>
+
+    <section class="christmas-content">
+
+      <p class="date">✦ DECEMBER 25, 2026 ✦</p>
+
+      <h1>Merry Christmas</h1>
+
+      <div class="line"></div>
+
+      <h2>Season of Love & Happiness</h2>
+
+      <p class="message">
+        May your Christmas be filled with love,
+        joy, peace and endless happiness.
+        May every moment bring warmth to your heart
+        and every dream shine like a star.
+      </p>
+
+      <p class="wish">
+        Wishing You A Magical Christmas
+      </p>
+
+      <p class="footer">
+        WITH LOVE & WARM WISHES
+      </p>
+
+    </section>
+
   </main>
 
-  <div class="controls" role="toolbar" aria-label="দৃশ্য নিয়ন্ত্রণ">
-    <button id="btn-pause" type="button" aria-pressed="false">অ্যানিমেশন থামান</button>
-    <button id="btn-snow" type="button" aria-pressed="true">বরফ পড়া বন্ধ করুন</button>
-    <button id="btn-lights" type="button" aria-pressed="true">আলো বন্ধ করুন</button>
-  </div>
-
-  <p class="hint">উপহারের উপর ক্লিক করুন, অথবা Tab চেপে ফোকাস করে Enter/Space চাপুন।</p>
-  <p id="status" class="visually-hidden" aria-live="polite"></p>
-
-  <script src="script.js"></script>
 </body>
+
 </html>
